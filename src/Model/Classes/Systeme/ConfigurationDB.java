@@ -44,9 +44,9 @@ public class ConfigurationDB {
 		
 		this.sgdbr = "mysql";
 		//this.host = "192.168.0.33";
-		//this.host = "172.16.100.100";
-		//this.host = "172.16.130.25";
-		this.host = "192.168.1.29";
+		//this.host = "192.168.1.29";
+		//this.host = "172.16.130.228";
+		this.host = "172.16.130.228";
 		this.dbname = "FFBSQ";
 		this.user = "user_web";
 		this.password = "uw:971!";
